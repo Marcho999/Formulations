@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Panel de Productos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1> Ingreso De Productos</h1>
+        <p>Gestor De Inventario Zapadictos</p>
+    </header>
+
+    <section class="card-form">
+        <h2>Nuevo Producto</h2>
+
+        <form id="formProducto">
+
+            <div class="grid">
+                <div class="input-group">
+                    <label>Nombre</label>
+                    <input type="text" id="nombre" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Precio</label>
+                    <input type="number" id="precio" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Categoría</label>
+                    <select id="categoria" required>
+                        <option value="">Seleccionar</option>
+                        <option>Zapatillas Elegantes</option>
+                        <option>Zapatillas Deportivas</option>
+                        <option>Zapatillas Casual</option>
+                        <option>Otro</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Adjuntar Video</label>
+                    <input type="file" id="video" accept="video/*">
+                </div>
+            </div>
+
+            <div class="preview-container">
+                <video id="previewVideo" controls></video>
+            </div>
+
+            <button type="submit" class="btn">Guardar Producto</button>
+
+        </form>
+    </section>
+
+    <section class="card-table">
+        <h2>Lista de Productos</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Precio</th>
+                    <th>Categoría</th>
+                    <th>Video</th>
+                    <th>Eliminar</th>
+                </tr>
+            </thead>
+            <tbody id="tablaProductos"></tbody>
+        </table>
+    </section>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

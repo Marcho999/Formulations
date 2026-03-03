@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panel de Productos</title>
+<link rel="stylesheet" href="./css/formulario.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+<h2>Formulario de Producto</h2>
+
+<form id="productForm">
+
+<div class="form-row">
+<div class="form-group">
+<label>Nombre</label>
+<input type="text" id="nombre" required>
+</div>
+
+<div class="form-group">
+<label>Precio</label>
+<input type="number" id="precio" required>
+</div>
+</div>
+
+<div class="form-row">
+<div class="form-group">
+<label>Categoría</label>
+<select id="categoria" required>
+<option value="">Seleccione</option>
+<option>Hogar</option>
+<option>Otros</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Imagen URL (opcional)</label>
+<input type="text" id="imagenURL">
+</div>
+</div>
+
+<div class="form-group">
+<label>O subir imagen</label>
+<input type="file" id="imagenFile" accept="image/*">
+</div>
+
+<div class="preview">
+<img id="previewImg">
+</div>
+
+<button type="submit" class="btn-main">Registrar Producto</button>
+
+</form>
+</div>
+
+<div class="card">
+<h2>Productos Registrados</h2>
+
+<table>
+<thead>
+<tr>
+<th>Imagen</th>
+<th>Nombre</th>
+<th>Precio</th>
+<th>Categoría</th>
+<th>Acción</th>
+</tr>
+</thead>
+<tbody id="tablaProductos"></tbody>
+</table>
+
+</div>
+
+</div>
+
+<script src="./js/formulario.js"></script>
+</body>
+</html>
